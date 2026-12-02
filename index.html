@@ -1,0 +1,1010 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-container-low": "#F7F4F0",
+          "error-container": "#FFDAD6",
+          "background": "#FFFFFF",
+          "primary-fixed": "#88C9F9",
+          "surface-container-highest": "#DFD3C5",
+          "surface-variant": "#E8DDD0",
+          "surface-dim": "#F2ECE4",
+          "inverse-on-surface": "#FFFFFF",
+          "surface": "#FFFFFF",
+          "secondary-fixed-dim": "#DFD1BE",
+          "primary-fixed-dim": "#E6F2FC",
+          "on-error-container": "#93000A",
+          "on-tertiary-fixed": "#10273B",
+          "primary-container": "#2D6CC0",
+          "on-primary-fixed": "#0E2D59",
+          "inverse-surface": "#333333",
+          "on-primary-fixed-variant": "#1E5AA8",
+          "primary": "#1E5AA8",
+          "deep-moss": "#F4F8FD",
+          "on-secondary-fixed-variant": "#4D4133",
+          "tertiary-container": "#E6F3FD",
+          "surface-container-high": "#EFE7DC",
+          "on-primary-container": "#FFFFFF",
+          "on-tertiary-fixed-variant": "#1A4A73",
+          "on-tertiary": "#FFFFFF",
+          "secondary-container": "#F3ECE3",
+          "tertiary": "#2D6CC0",
+          "secondary": "#1E5AA8",
+          "secondary-fixed": "#E8DDD0",
+          "surface-container": "#F7F4F0",
+          "error": "#BA1A1A",
+          "tertiary-fixed-dim": "#B8DDFB",
+          "on-surface": "#333333",
+          "on-surface-variant": "#555555",
+          "on-primary": "#FFFFFF",
+          "inverse-primary": "#88C9F9",
+          "on-tertiary-container": "#1E5AA8",
+          "on-background": "#333333",
+          "surface-tint": "#1E5AA8",
+          "surface-container-lowest": "#FFFFFF",
+          "on-secondary": "#FFFFFF",
+          "on-error": "#FFFFFF",
+          "mineral-slate": "#666666",
+          "surface-bright": "#FFFFFF",
+          "outline": "#6E655A",
+          "tertiary-fixed": "#E6F3FD",
+          "on-secondary-container": "#333333",
+          "outline-variant": "#E8DDD0",
+          "on-secondary-fixed": "#333333"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1.5rem",
+          "gutter": "1rem",
+          "space-xl": "2.25rem",
+          "space-2xl": "3.5rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem",
+          "space-xs": "0.25rem",
+          "margin": "1.25rem"
+        },
+        "fontFamily": {
+          "label-sm": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"],
+          "body-md": ["Plus Jakarta Sans"],
+          "quote-editorial": ["Playfair Display"],
+          "stat-counter": ["Playfair Display"],
+          "label-md": ["Plus Jakarta Sans"],
+          "headline-lg": ["Playfair Display"],
+          "body-sm": ["Plus Jakarta Sans"],
+          "display-mobile": ["Playfair Display"],
+          "headline-md": ["Playfair Display"],
+          "display": ["Playfair Display"],
+          "headline-sm": ["Playfair Display"],
+          "label-lg": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+          "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+          "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+          "quote-editorial": ["22px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+          "stat-counter": ["38px", { "lineHeight": "40px", "fontWeight": "500" }],
+          "label-md": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+          "headline-lg": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+          "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+          "display-mobile": ["34px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+          "headline-md": ["24px", { "lineHeight": "30px", "fontWeight": "400" }],
+          "display": ["42px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+          "headline-sm": ["20px", { "lineHeight": "26px", "fontWeight": "500" }],
+          "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.04em", "fontWeight": "600" }]
+        }
+      }
+    }
+  };
+</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed/40 selection:text-on-surface">
+
+<!-- FULL-WIDTH AIRY WHITE HEADER -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md border-b border-outline-variant shadow-[0_4px_24px_rgba(30,90,168,0.06)]">
+<div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between">
+<a class="flex flex-col group" data-path="obras" href="#">
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">Cantera &amp; Cal</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Estudio de Arquitectura · Antigua Guatemala</span>
+</a>
+<nav class="hidden xl:flex items-center gap-2" data-active-classes="bg-primary text-on-primary font-semibold rounded-full">
+<a aria-current="page" class="px-4 py-1.5 transition-all bg-primary text-on-primary font-semibold rounded-full" data-path="obras" href="#">Obras</a>
+<a class="px-4 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all" data-path="estudio-y-filosofia" href="#">Estudio &amp; Filosofía</a>
+<a class="px-4 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all" data-path="oficio-y-materiales" href="#">Oficio &amp; Materiales</a>
+<a class="px-4 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all" data-path="metodologia" href="#">Metodología</a>
+<a class="px-4 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all" data-path="contacto" href="#">Contacto</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center px-6 py-2.5 rounded-full bg-gradient-to-r from-[#1E5AA8] to-[#2D6CC0] hover:opacity-95 text-on-primary font-label-lg text-label-lg tracking-wide transition-all shadow-md" data-path="agendar-consulta" href="#">Agendar consulta</a>
+</div>
+</div>
+</header>
+
+<main class="w-full pt-20 bg-surface min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col w-full">
+
+<!-- HERO SECTION (Clear Full-Width Sunlight Photo + Overlapping White Cycladic Podium) -->
+<section class="relative w-full">
+<div class="w-full min-h-[440px] lg:min-h-[500px] bg-cover bg-center relative flex items-start justify-end p-6 lg:p-12" style="background-image: url(&#34;assets/hero-casa-colonial.jpg&#34;);">
+<!-- Floating Beveled Crystal-Glass Emblematic Work Card on Top-Right -->
+<div class="max-w-sm rounded-3xl p-[1.5px] bg-gradient-to-br from-white/95 via-[#88C9F9]/45 to-white/20 shadow-[0_24px_48px_-12px_rgba(30,90,168,0.20),0_0_24px_rgba(255,255,255,0.30)]">
+<div class="relative rounded-[22.5px] bg-white/15 backdrop-blur-xl p-space-lg flex flex-col gap-2.5 overflow-hidden shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.95),inset_1.5px_0_1px_rgba(255,255,255,0.65),inset_0_-2px_8px_rgba(136,201,249,0.22),inset_-1.5px_0_4px_rgba(30,90,168,0.10)]">
+<div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-[#88C9F9]/10"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="px-3.5 py-1 rounded-full bg-[#16202C]/65 backdrop-blur-xl border border-surface/25 shadow-sm font-label-sm text-label-sm uppercase tracking-widest text-on-primary font-bold">Obra Emblemática · 2024</span>
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-normal">Casa del Patio de Naranjos</h3>
+<p class="font-body-sm text-body-sm text-primary font-semibold mt-0.5">Casco Histórico, Antigua Guatemala</p>
+</div>
+<p class="relative z-10 font-body-sm text-body-sm text-on-surface leading-relaxed">Crujías coloniales restauradas con bovedillas de ladrillo y galería de arcos de medio punto que canalizan la brisa matutina de Agua y Fuego.</p>
+</div>
+</div>
+</div>
+
+<!-- Beveled Crystal-Glass Overlapping Podium Card -->
+<div class="max-w-7xl mx-auto px-6 lg:px-12 -mt-20 relative z-10 pb-space-xl">
+<div class="rounded-3xl p-[1.5px] bg-gradient-to-br from-white/95 via-[#88C9F9]/45 to-white/20 shadow-[0_24px_48px_-12px_rgba(30,90,168,0.18),0_0_24px_rgba(255,255,255,0.30)]">
+<div class="relative rounded-[22.5px] bg-white/15 backdrop-blur-xl p-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center overflow-hidden shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.95),inset_1.5px_0_1px_rgba(255,255,255,0.65),inset_0_-2px_8px_rgba(136,201,249,0.22),inset_-1.5px_0_4px_rgba(30,90,168,0.10)]">
+<div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-[#88C9F9]/10"></div>
+<div class="relative z-10 lg:col-span-7 space-y-space-md">
+<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-primary-fixed-dim/75 backdrop-blur-md border border-primary-fixed">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Estudio de Arquitectura · Antigua Guatemala</span>
+</div>
+<h1 class="font-display text-display text-on-surface tracking-tight leading-tight">Casas que guardan la luz de Antigua</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Diseñamos y restauramos residencias coloniales en el valle de Panchoy. Obra de cantería viva, artesonados de cedro, galerías de arcos que abrazan patios de sombra y teja artesanal concebidas para trascender generaciones.</p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#1E5AA8] to-[#2D6CC0] hover:opacity-95 text-on-primary font-label-lg text-label-lg shadow-lg transition-all" href="#contacto-estudio">
+<span>Agendar consulta</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white/55 backdrop-blur-md hover:bg-white/75 border border-white/70 text-on-surface transition-all font-label-lg text-label-lg" href="#catalogo-obras">
+<span>Ver proyectos</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</a>
+</div>
+</div>
+<!-- 3 Metrics Grid on Right (Flat Typographic Columns) -->
+<div class="relative z-10 lg:col-span-5 grid grid-cols-3 divide-x divide-primary/15 py-2">
+<div class="flex flex-col items-center justify-center px-3 text-center">
+<span class="font-stat-counter text-stat-counter text-primary font-medium">48</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mt-1">Licencias CNPAG</span>
+</div>
+<div class="flex flex-col items-center justify-center px-3 text-center">
+<span class="font-stat-counter text-stat-counter text-primary-container font-medium">1:3</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mt-1">Área / Patio</span>
+</div>
+<div class="flex flex-col items-center justify-center px-3 text-center">
+<span class="font-stat-counter text-stat-counter text-primary font-medium">196</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mt-1">Años de oficio</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- QUOTE CALLOUT SECTION (Centered Aegean Editorial Band) -->
+
+
+<!-- CATÁLOGO DE OBRAS (Flatter Seamless 3x2 Editorial Grid) -->
+<section class="w-full bg-surface py-space-2xl" id="catalogo-obras">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="space-y-space-xs max-w-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Portafolio Seleccionado</span>
+<h2 class="font-display text-display text-on-surface">Residencias con memoria</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Cada edificación dialoga con la traza urbana protegida del valle de Panchoy bajo directrices CNPAG. Rigor técnico e identidad histórica.
+        </p>
+</div>
+<div class="inline-flex items-center gap-2">
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-semibold transition-all">Todos (6)</button>
+<button class="px-4 py-2 rounded-full text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-all">Obra Nueva</button>
+<button class="px-4 py-2 rounded-full text-on-surface-variant hover:text-primary font-label-lg text-label-lg transition-all">Restauración</button>
+</div>
+</div>
+
+<!-- Seamless Flush 3x2 Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 bg-surface-container-low">
+<!-- Card 1 (Giant Aegean Blue 01 straddling seam) -->
+<article class="group flex flex-col bg-surface-container-low border-b md:border-r border-outline-variant">
+<div class="relative h-64 overflow-hidden bg-surface-container">
+<img alt="Arco de Santa Catalina sobre calle empedrada de Antigua Guatemala" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1642435609992-0dcd247f7432?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+<div class="absolute top-5 left-5">
+<span class="px-3.5 py-1 rounded-full bg-surface text-primary border border-primary-fixed shadow-sm font-label-sm text-label-sm uppercase tracking-wider font-bold">Restauración</span>
+</div>
+</div>
+<div class="px-7 pb-8 pt-0 flex-1 flex flex-col justify-between space-y-5 relative z-10">
+<div>
+<span class="font-body-lg text-[76px] leading-none font-bold tracking-tight text-primary block -mt-10 mb-3 select-none" style="paint-order: stroke fill; -webkit-text-stroke: 4px #F7F4F0;">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Casa Calle del Arco</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Recuperación integral de crujías del siglo XVIII, refacción de viguería y fuente octogonal.</p>
+</div>
+<div class="space-y-4">
+<div class="pt-4 border-t border-outline-variant grid grid-cols-3 gap-2 text-left">
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ubicación</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">La Merced</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Área</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">580 m²</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Año</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">2023</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary font-semibold hover:text-primary-container transition-colors" href="#">
+<span>Ver expediente fotográfico</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+
+<!-- Card 2 (Split-Contrast 02 straddling seam) -->
+<article class="group flex flex-col bg-surface-container-low border-b lg:border-r border-outline-variant">
+<div class="relative h-64 overflow-hidden bg-surface-container">
+<img alt="Corredor colonial con columnas de madera, piso de barro y jardín interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1635687202393-b7591bdaaafa?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+<div class="absolute top-5 left-5">
+<span class="px-3.5 py-1 rounded-full bg-primary text-on-primary shadow-sm font-label-sm text-label-sm uppercase tracking-wider font-bold">Obra Nueva</span>
+</div>
+</div>
+<div class="px-7 pb-8 pt-0 flex-1 flex flex-col justify-between space-y-5 relative z-10">
+<div>
+<span class="font-body-lg text-[76px] leading-none font-bold tracking-tight text-primary block -mt-10 mb-3 select-none" style="paint-order: stroke fill; -webkit-text-stroke: 4px #F7F4F0;">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Casa de los Corredores</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Estructura moderna en muros dobles de ladrillo y calicanto con patios concatenados.</p>
+</div>
+<div class="space-y-4">
+<div class="pt-4 border-t border-outline-variant grid grid-cols-3 gap-2 text-left">
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ubicación</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">San Pedro</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Área</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">340 m²</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Año</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">2022</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary font-semibold hover:text-primary-container transition-colors" href="#">
+<span>Ver expediente fotográfico</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+
+<!-- Card 3 (Quiet small editorial 03 below seam) -->
+<article class="group flex flex-col bg-surface-container-low border-b md:border-r lg:border-r-0 border-outline-variant">
+<div class="relative h-64 overflow-hidden bg-surface-container">
+<img alt="Balcón colonial de madera tallada con columnas torneadas y canecillos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1759307335273-cd746f9ba9a7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+<div class="absolute top-5 left-5">
+<span class="px-3.5 py-1 rounded-full bg-surface text-on-surface border border-outline-variant shadow-sm font-label-sm text-label-sm uppercase tracking-wider font-bold">Remodelación</span>
+</div>
+</div>
+<div class="px-7 pb-8 pt-0 flex-1 flex flex-col justify-between space-y-5 relative z-10">
+<div>
+<span class="font-body-lg text-[76px] leading-none font-bold tracking-tight text-primary block -mt-10 mb-3 select-none" style="paint-order: stroke fill; -webkit-text-stroke: 4px #F7F4F0;">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Casa de los Balcones</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Incorporación de canecillos de cedro tallados y mirador con vista a los tres volcanes.</p>
+</div>
+<div class="space-y-4">
+<div class="pt-4 border-t border-outline-variant grid grid-cols-3 gap-2 text-left">
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ubicación</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">San Pedro H.</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Área</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">290 m²</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Año</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">2023</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary font-semibold hover:text-primary-container transition-colors" href="#">
+<span>Ver expediente fotográfico</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+
+<!-- Card 4 (Giant Solid Dark 04 straddling seam) -->
+<article class="group flex flex-col bg-surface-container-low border-b lg:border-b-0 lg:border-r border-outline-variant">
+<div class="relative h-64 overflow-hidden bg-surface-container">
+<img alt="Patio con arcadas encaladas, galería superior y fuente de cantera" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1755438756152-1e197857a210?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+<div class="absolute top-5 left-5">
+<span class="px-3.5 py-1 rounded-full bg-surface text-primary border border-primary-fixed shadow-sm font-label-sm text-label-sm uppercase tracking-wider font-bold">Restauración</span>
+</div>
+</div>
+<div class="px-7 pb-8 pt-0 flex-1 flex flex-col justify-between space-y-5 relative z-10">
+<div>
+<span class="font-body-lg text-[76px] leading-none font-bold tracking-tight text-primary block -mt-10 mb-3 select-none" style="paint-order: stroke fill; -webkit-text-stroke: 4px #F7F4F0;">04</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Hacienda San Felipe</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Consolidación sismo-resistente de arquerías de calicanto y rescate de enlucidos centenarios.</p>
+</div>
+<div class="space-y-4">
+<div class="pt-4 border-t border-outline-variant grid grid-cols-3 gap-2 text-left">
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ubicación</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">San Felipe</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Área</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">850 m²</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Año</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">2021</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary font-semibold hover:text-primary-container transition-colors" href="#">
+<span>Ver expediente fotográfico</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+
+<!-- Card 5 (Giant Solid Dark 05 straddling seam) -->
+<article class="group flex flex-col bg-surface-container-low border-b md:border-b-0 md:border-r border-outline-variant">
+<div class="relative h-64 overflow-hidden bg-surface-container">
+<img alt="Tejados de barro cocido de Antigua Guatemala con cerros al fondo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1558960451-57d7fbae8a24?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+<div class="absolute top-5 left-5">
+<span class="px-3.5 py-1 rounded-full bg-primary text-on-primary shadow-sm font-label-sm text-label-sm uppercase tracking-wider font-bold">Obra Nueva</span>
+</div>
+</div>
+<div class="px-7 pb-8 pt-0 flex-1 flex flex-col justify-between space-y-5 relative z-10">
+<div>
+<span class="font-body-lg text-[76px] leading-none font-bold tracking-tight text-primary block -mt-10 mb-3 select-none" style="paint-order: stroke fill; -webkit-text-stroke: 4px #F7F4F0;">05</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Casa Vista al Agua</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Residencia familiar orientada al Volcán de Agua con alpendres corridos y búcaros sonoros.</p>
+</div>
+<div class="space-y-4">
+<div class="pt-4 border-t border-outline-variant grid grid-cols-3 gap-2 text-left">
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ubicación</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">San Juan</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Área</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">390 m²</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Año</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">2024</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary font-semibold hover:text-primary-container transition-colors" href="#">
+<span>Ver expediente fotográfico</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+
+<!-- Card 6 (Giant Outlined/Hollow 06 straddling seam) -->
+<article class="group flex flex-col bg-surface-container-low">
+<div class="relative h-64 overflow-hidden bg-surface-container">
+<img alt="Ventana con reja de hierro forjado sobre muro de ladrillo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1760097679460-36a94c990417?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+<div class="absolute top-5 left-5">
+<span class="px-3.5 py-1 rounded-full bg-surface text-primary border border-primary-fixed shadow-sm font-label-sm text-label-sm uppercase tracking-wider font-bold">Restauración</span>
+</div>
+</div>
+<div class="px-7 pb-8 pt-0 flex-1 flex flex-col justify-between space-y-5 relative z-10">
+<div>
+<span class="font-body-lg text-[76px] leading-none font-bold tracking-tight text-primary block -mt-10 mb-3 select-none" style="paint-order: stroke fill; -webkit-text-stroke: 4px #F7F4F0;">06</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Casona del Calvario</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Intervención en crujía perimetral y forja tradicional de rejas de pecho de paloma.</p>
+</div>
+<div class="space-y-4">
+<div class="pt-4 border-t border-outline-variant grid grid-cols-3 gap-2 text-left">
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ubicación</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">El Calvario</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Área</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">460 m²</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Año</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">2023</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary font-semibold hover:text-primary-container transition-colors" href="#">
+<span>Ver expediente fotográfico</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- AUTENTICIDAD & OFICIO (Flatter Borderless Editorial Columns + Clean Sample Strip) -->
+<section class="w-full bg-surface-container-low/50 py-space-2xl border-y border-outline-variant">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-space-xl">
+<div class="max-w-2xl mx-auto text-center space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Autenticidad &amp; Materia</span>
+<h2 class="font-display text-display text-on-surface">El oficio está en los detalles</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Seleccionamos cada material de canteras locales, tejares tradicionales y talleres familiares de herrería viva. La arquitectura respira a través de sustancias que envejecen con dignidad.
+        </p>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10 pt-4">
+<div class="flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-2xl text-primary block">hardware</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Piedra Cantera Viva</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cincelada a mano por talladores en San Pedro Las Huertas. Pilastras, basamentos y gárgolas volcánicas con acabado apomazado natural.</p>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ORIGEN: SAN PEDRO</span>
+<span class="text-primary font-bold">CANTERA GRIS &amp; OCRE</span>
+</div>
+</div>
+
+<div class="flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-2xl text-primary block">roofing</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Barro &amp; Teja Cocida</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Teja curva colonial horneada en leña, baldosa de barro rojo para solados y ladrillo tajón asentado en pasta de cal apagada.</p>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ORIGEN: PASTORES</span>
+<span class="text-primary font-bold">TERRACOTA ARTESANAL</span>
+</div>
+</div>
+
+<div class="flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-2xl text-primary block">carpenter</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Cedro &amp; Conacaste</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Maderas secadas al sol sin químicos agresivos. Artesonados de par y nudillo, puertas machihembradas con clavazón de bronce.</p>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>TALLER: CIUDAD VIEJA</span>
+<span class="text-primary font-bold">CEDRO AMARGO</span>
+</div>
+</div>
+
+<div class="flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-2xl text-primary block">lock</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Hierro Forjado a Fuego</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rejería de ventana arrodillada, aldabones zoomorfos, goznes martillados y faroles zaguán con pátina de óxido estabilizado.</p>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ORIGEN: SAN ANTONIO</span>
+<span class="text-primary font-bold">FORJA EN YUNQUE</span>
+</div>
+</div>
+
+<div class="flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-2xl text-primary block">format_paint</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Mortero de Cal Viva</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Morteros transpirables de cal en pasta madurada por 6 meses con arena de río. Elimina la humedad atrapada y aporta texturas sedosas.</p>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>TALLER PROPIO</span>
+<span class="text-primary font-bold">CALICANO COLONIAL</span>
+</div>
+</div>
+
+<div class="flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-2xl text-primary block">water_drop</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Agua Sonora &amp; Patios</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Búcaros adosados al muro y pilas centrales de cantera esculpida. El sonido del agua fresca enfría el microclima interior del zaguán.</p>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>HIDRÁULICA TRADICIONAL</span>
+<span class="text-primary font-bold">CANTERA TALLADA</span>
+</div>
+</div>
+</div>
+
+<div class="w-full pt-8 border-t border-outline-variant flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-3xl text-primary shrink-0">inventory_2</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Cajón de muestras táctiles para propietarios</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Enviamos muestras físicas de calicanto pulido, teja, cantera y maderas nobles antes de la primera sesión conceptual.</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#1E5AA8] to-[#2D6CC0] hover:opacity-95 text-on-primary font-label-lg text-label-lg transition-all whitespace-nowrap shadow-md" href="#contacto-estudio">
+<span>Solicitar envío de muestras</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- METODOLOGÍA DEL TALLER & SERVICIOS INTEGRALES (Flatter Editorial Timeline + Open 2-Col Services) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-space-2xl w-full space-y-space-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Rigor Técnico</span>
+<h2 class="font-display text-display text-on-surface">Metodología de intervención patrimonial</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Construir o rehabilitar en La Antigua Guatemala exige conciliar una legislación de conservación de 1969 con estándares sismorresistentes contemporáneos.
+        </p>
+<div class="border-l-2 border-primary pl-5 py-1 space-y-1">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+<span class="font-label-lg text-label-lg">Certificación CNPAG Oficial</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Nuestro equipo gestiona íntegramente las carpetas técnicas ante el Consejo Nacional para la Protección de La Antigua Guatemala, reduciendo tiempos de aprobación sin comprometer el alma arquitectónica.
+          </p>
+</div>
+<div class="relative rounded-2xl overflow-hidden aspect-video">
+<img alt="Arquitecto trazando planos con lápiz y escalímetro" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&amp;fit=crop&amp;w=1600&amp;q=80">
+</div>
+</div>
+
+<div class="lg:col-span-7 divide-y divide-outline-variant">
+<div class="py-6 first:pt-0 flex items-start gap-6">
+<span class="font-stat-counter text-headline-md text-primary shrink-0 w-10">01</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Conversación inicial &amp; Visión</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Reunión exhaustiva en nuestro taller para dilucidar las dinámicas familiares, necesidades contemporáneas de habitabilidad y afinidad matérica.</p>
+</div>
+</div>
+<div class="py-6 flex items-start gap-6">
+<span class="font-stat-counter text-headline-md text-primary shrink-0 w-10">02</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Levantamiento arqueológico &amp; Muros</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Exploración estratigráfica de cimientos, análisis de muros de calicanto preexistentes, asoleamiento y vientos dominantes del valle.</p>
+</div>
+</div>
+<div class="py-6 flex items-start gap-6">
+<span class="font-stat-counter text-headline-md text-primary shrink-0 w-10">03</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Anteproyecto &amp; Maqueta viva</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Desarrollo de bocetos al carbón, cortes axonométricos y modelos a escala para verificar el comportamiento de la luz cenital en galerías y alpendres.</p>
+</div>
+</div>
+<div class="py-6 flex items-start gap-6">
+<span class="font-stat-counter text-headline-md text-primary shrink-0 w-10">04</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Expediente ejecutivo &amp; Dictamen CNPAG</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Confección de memorias estructurales antisísmicas y tramitación de licencias municipales con el 100% de cumplimiento del reglamento histórico.</p>
+</div>
+</div>
+<div class="py-6 flex items-start gap-6">
+<span class="font-stat-counter text-headline-md text-primary shrink-0 w-10">05</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Ejecución con maestros artesanos</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Supervisión in situ semanal. Asentado manual de mampostería, talla de piezas singulares y forja a medida sin recurrir a prefabricados genéricos.</p>
+</div>
+</div>
+<div class="py-6 last:pb-0 flex items-start gap-6">
+<span class="font-stat-counter text-headline-md text-primary shrink-0 w-10">06</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Entrega de llaves &amp; Bitácora patrimonial</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Entrega de la residencia con un libro encuadernado que documenta la procedencia de cada piedra, manual de mantenimiento de cal y planos definitivos.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10 pt-8 border-t border-outline-variant">
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-2xl">domain_add</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Residencias Nuevas</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Diseño arquitectónico contemporáneo arraigado en la tipología del patio colonial: proporciones auroras, traspatios de servicio invisibles y máximo confort térmico.</p>
+<ul class="space-y-2 text-on-surface font-body-sm text-body-sm pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Urbanismo solar y orientación bioclimática</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Instalaciones inteligentes totalmente ocultas</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Diseño integral de búcaros, iluminación y jardines</li>
+</ul>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-2xl">history_edu</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Restauración Patrimonial</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Consolidación y puesta en valor de ruinas, conventos y casonas históricas catalogadas. Criterios de anastilosis, reversibilidad y fidelidad constructiva.</p>
+<ul class="space-y-2 text-on-surface font-body-sm text-body-sm pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Dictámenes técnicos arqueológicos y estructurales</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Inyección de grietas y cosido de calicanto sísmico</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Reconstrucción de techumbres de artesonado en peligro</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- PLANOTECA & TRAZADO ARQUITECTÓNICO (Aegean Cyanotype Grid + 7/5 Split + 3-Col Metrics) -->
+<section class="relative w-full bg-deep-moss text-on-surface py-space-2xl overflow-hidden border-y border-outline-variant" id="planoteca-tecnica">
+<div class="absolute inset-0 pointer-events-none opacity-35" style="background-image: linear-gradient(to right, rgba(30, 90, 168, 0.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(30, 90, 168, 0.08) 1px, transparent 1px), linear-gradient(to right, rgba(30, 90, 168, 0.16) 1px, transparent 1px), linear-gradient(to bottom, rgba(30, 90, 168, 0.16) 1px, transparent 1px); background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;"></div>
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 space-y-space-xl">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="max-w-2xl space-y-space-xs">
+<div class="inline-flex items-center gap-2.5 px-3.5 py-1 rounded-full bg-surface border border-primary-fixed">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Planoteca &amp; Trazado Técnico</span>
+</div>
+<h2 class="font-display text-display text-on-surface pt-1">Precisión constructiva sobre el papel y en la obra</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Cada residencia nace de un levantamiento milimétrico y un expediente de planos ejecutivos visados ante el CNPAG. Unimos el rigor del dibujo arquitectónico clásico con ingeniería sismorresistente contemporánea.
+          </p>
+</div>
+<div class="inline-flex items-center gap-3 text-on-surface shrink-0">
+<span class="material-symbols-outlined text-[24px] text-primary">architecture</span>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-widest text-primary">Colegiado Activo · C.A.G.</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Arq. L. G. Córdova · Reg. 1148</span>
+</div>
+</div>
+</div>
+
+<!-- Side-by-Side 7/5 Blueprint Plates (Flattened) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start pt-4">
+<div class="lg:col-span-7 flex flex-col justify-between space-y-4">
+<div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="px-3 py-1 rounded-full bg-primary-fixed-dim border border-primary-fixed font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Lámina A-01</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Planta Arquitectónica · Tipología de Patio Central</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ejes estructurales, crujías de calicanto y galería perimetral de arcos</p>
+</div>
+</div>
+<div class="flex items-center gap-3 font-label-sm text-label-sm uppercase tracking-wider text-primary">
+<span>ESC. 1:100</span>
+<span class="w-1 h-1 rounded-full bg-primary-fixed"></span>
+<span>COTAS EN METROS</span>
+</div>
+</div>
+<div class="relative rounded-2xl bg-surface border border-primary-fixed p-3 overflow-hidden">
+<svg aria-label="Plano arquitectónico de planta de casa colonial con patio central, ejes y cotas" class="w-full h-auto" fill="none" viewBox="0 0 820 440" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="20" id="bp-subgrid-santorini" patternUnits="userSpaceOnUse" width="20">
+<path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E5AA8" stroke-opacity="0.08" stroke-width="0.6"></path>
+</pattern>
+</defs>
+<rect fill="url(#bp-subgrid-santorini)" height="440" width="820" x="0" y="0"></rect>
+<g stroke="#2D6CC0" stroke-dasharray="6 4 1 4" stroke-opacity="0.35" stroke-width="0.8">
+<line x1="110" x2="110" y1="28" y2="412"></line>
+<line x1="250" x2="250" y1="28" y2="412"></line>
+<line x1="570" x2="570" y1="28" y2="412"></line>
+<line x1="710" x2="710" y1="28" y2="412"></line>
+<line x1="55" x2="765" y1="70" y2="70"></line>
+<line x1="55" x2="765" y1="150" y2="150"></line>
+<line x1="55" x2="765" y1="290" y2="290"></line>
+<line x1="55" x2="765" y1="370" y2="370"></line>
+</g>
+<g fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700" stroke="#1E5AA8" stroke-width="1" text-anchor="middle">
+<circle cx="110" cy="20" r="10"></circle><text fill="#1E5AA8" stroke="none" x="110" y="23.5">A</text>
+<circle cx="250" cy="20" r="10"></circle><text fill="#1E5AA8" stroke="none" x="250" y="23.5">B</text>
+<circle cx="570" cy="20" r="10"></circle><text fill="#1E5AA8" stroke="none" x="570" y="23.5">C</text>
+<circle cx="710" cy="20" r="10"></circle><text fill="#1E5AA8" stroke="none" x="710" y="23.5">D</text>
+<circle cx="42" cy="70" r="10"></circle><text fill="#1E5AA8" stroke="none" x="42" y="73.5">1</text>
+<circle cx="42" cy="150" r="10"></circle><text fill="#1E5AA8" stroke="none" x="42" y="153.5">2</text>
+<circle cx="42" cy="290" r="10"></circle><text fill="#1E5AA8" stroke="none" x="42" y="293.5">3</text>
+<circle cx="42" cy="370" r="10"></circle><text fill="#1E5AA8" stroke="none" x="42" y="373.5">4</text>
+</g>
+<g stroke="#1E5AA8" stroke-width="1.6">
+<rect fill="#88C9F9" fill-opacity="0.20" height="300" width="600" x="110" y="70"></rect>
+<rect fill="#FFFFFF" fill-opacity="0.90" height="276" width="576" x="122" y="82"></rect>
+</g>
+<g stroke="#1E5AA8" stroke-width="1.3">
+<line x1="250" x2="250" y1="82" y2="150"></line>
+<line x1="410" x2="410" y1="82" y2="150"></line>
+<line x1="570" x2="570" y1="82" y2="150"></line>
+<line x1="250" x2="250" y1="290" y2="358"></line>
+<line x1="375" x2="375" y1="290" y2="358"></line>
+<line x1="445" x2="445" y1="290" y2="358"></line>
+<line x1="570" x2="570" y1="290" y2="358"></line>
+<line x1="122" x2="205" y1="220" y2="220"></line>
+<line x1="615" x2="698" y1="220" y2="220"></line>
+<line x1="205" x2="205" y1="150" y2="290"></line>
+<line x1="615" x2="615" y1="150" y2="290"></line>
+<line x1="122" x2="698" y1="150" y2="150"></line>
+<line x1="122" x2="698" y1="290" y2="290"></line>
+</g>
+<rect fill="#E6F2FC" fill-opacity="0.6" height="140" stroke="#2D6CC0" stroke-dasharray="3 3" stroke-width="0.9" width="320" x="250" y="150"></rect>
+<rect fill="#F7F4F0" height="96" stroke="#1E5AA8" stroke-width="1.2" width="240" x="290" y="172"></rect>
+<polygon fill="#FFFFFF" points="410,196 426,203 433,220 426,237 410,244 394,237 387,220 394,203" stroke="#1E5AA8" stroke-width="1.4"></polygon>
+<circle cx="410" cy="220" fill="#88C9F9" fill-opacity="0.45" r="10" stroke="#1E5AA8" stroke-width="1"></circle>
+<circle cx="410" cy="220" fill="#1E5AA8" r="2"></circle>
+<g fill="#1E5AA8">
+<rect height="6" width="6" x="287" y="169"></rect><rect height="6" width="6" x="347" y="169"></rect><rect height="6" width="6" x="407" y="169"></rect><rect height="6" width="6" x="467" y="169"></rect><rect height="6" width="6" x="527" y="169"></rect>
+<rect height="6" width="6" x="287" y="265"></rect><rect height="6" width="6" x="347" y="265"></rect><rect height="6" width="6" x="407" y="265"></rect><rect height="6" width="6" x="467" y="265"></rect><rect height="6" width="6" x="527" y="265"></rect>
+<rect height="6" width="6" x="287" y="217"></rect><rect height="6" width="6" x="527" y="217"></rect>
+</g>
+<g stroke="#2D6CC0" stroke-width="1.4">
+<line stroke-dasharray="10 4 2 4" x1="88" x2="732" y1="220" y2="220"></line>
+<polygon fill="#2D6CC0" points="88,220 98,215 98,225"></polygon>
+<polygon fill="#2D6CC0" points="732,220 722,215 722,225"></polygon>
+</g>
+<text fill="#1E5AA8" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" x="78" y="210">A</text>
+<text fill="#1E5AA8" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" x="726" y="210">A&#39;</text>
+<g fill="#333333" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" stroke="#1E5AA8" stroke-width="0.8" text-anchor="middle">
+<line x1="110" x2="710" y1="395" y2="395"></line>
+<line x1="110" x2="110" y1="388" y2="402"></line>
+<line x1="710" x2="710" y1="388" y2="402"></line>
+<text stroke="none" x="410" y="410">24.60 m · FRENTE DE LOTE COLONIAL</text>
+<line x1="742" x2="742" y1="70" y2="370"></line>
+<line x1="735" x2="749" y1="70" y2="70"></line>
+<line x1="735" x2="749" y1="370" y2="370"></line>
+<text stroke="none" transform="rotate(-90 756 220)" x="756" y="220">16.20 m · FONDO DE CRUJÍAS</text>
+</g>
+<g fill="#333333" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.08em" text-anchor="middle">
+<text x="180" y="118">RECÁMARA PRINCIPAL</text>
+<text x="330" y="118">BIBLIOTECA</text>
+<text x="490" y="118">SALÓN DE CHIMENEA</text>
+<text x="640" y="118">COMEDOR</text>
+<text fill="#1E5AA8" x="410" y="190">PATIO DE NARANJOS</text>
+<text fill="#1E5AA8" x="410" y="258">BÚCARO OCTOGONAL</text>
+<text x="410" y="330">ZAGUÁN</text>
+<text x="163" y="188">ESTUDIO</text>
+<text x="656" y="188">COCINA</text>
+</g>
+<g transform="translate(74, 340)">
+<circle cx="0" cy="0" r="14" stroke="#1E5AA8" stroke-opacity="0.7" stroke-width="1"></circle>
+<polygon fill="#1E5AA8" points="0,-11 4,4 0,0 -4,4"></polygon>
+<text fill="#1E5AA8" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle" x="0" y="-17">N</text>
+</g>
+</svg>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-space-sm border-t border-outline-variant font-label-sm text-label-sm">
+<div>
+<span class="block text-on-surface-variant uppercase tracking-wider">Sistema Constructivo</span>
+<span class="text-on-surface font-semibold">Calicanto &amp; Teja Curva</span>
+</div>
+<div>
+<span class="block text-on-surface-variant uppercase tracking-wider">Proporción Patio</span>
+<span class="text-on-surface font-semibold">1 : 3.0 Aireación Cruzada</span>
+</div>
+<div>
+<span class="block text-on-surface-variant uppercase tracking-wider">Normativa Aplicada</span>
+<span class="text-on-surface font-semibold">Decreto 60-69 CNPAG</span>
+</div>
+<div>
+<span class="block text-on-surface-variant uppercase tracking-wider">Supervisión Técnica</span>
+<span class="text-on-surface font-semibold">Bitácora Semanal In Situ</span>
+</div>
+</div>
+</div>
+
+<div class="lg:col-span-5 flex flex-col justify-between gap-4">
+<div class="pb-3 border-b border-outline-variant">
+<span class="px-3 py-1 rounded-full bg-primary-fixed-dim border border-primary-fixed font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold inline-block mb-1">Lámina E-04 · Corte A-A&#39;</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Detalle de Artesonado &amp; Muro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cubierta de par y nudillo en cedro sobre muro reforzado</p>
+</div>
+<div class="rounded-2xl bg-surface border border-primary-fixed p-3">
+<svg aria-label="Corte constructivo de techumbre de teja, artesonado de cedro y columna de cantera" class="w-full h-auto" fill="none" viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg">
+<line stroke="#1E5AA8" stroke-width="1.5" x1="16" x2="304" y1="190" y2="190"></line>
+<line stroke="#2D6CC0" stroke-dasharray="3 3" stroke-opacity="0.5" stroke-width="0.8" x1="16" x2="304" y1="200" y2="200"></line>
+<rect fill="#88C9F9" fill-opacity="0.30" height="106" stroke="#1E5AA8" stroke-width="1.5" width="38" x="48" y="84"></rect>
+<rect fill="#E8DDD0" fill-opacity="0.7" height="22" stroke="#1E5AA8" stroke-width="1.2" width="54" x="40" y="190"></rect>
+<rect fill="#88C9F9" fill-opacity="0.35" height="10" stroke="#1E5AA8" stroke-width="1.2" width="24" x="192" y="180"></rect>
+<rect fill="#FFFFFF" height="80" stroke="#1E5AA8" stroke-width="1.4" width="14" x="197" y="100"></rect>
+<rect fill="#88C9F9" fill-opacity="0.35" height="8" stroke="#1E5AA8" stroke-width="1.2" width="24" x="192" y="92"></rect>
+<polygon fill="#E6F2FC" points="32,86 140,26 244,92 238,96 140,36 38,90" stroke="#1E5AA8" stroke-width="1.5"></polygon>
+<line stroke="#1E5AA8" stroke-width="1.2" x1="86" x2="194" y1="58" y2="58"></line>
+<line stroke="#2D6CC0" stroke-dasharray="2 2" stroke-width="1" x1="140" x2="140" y1="30" y2="92"></line>
+<g fill="#333333" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="600">
+<text x="250" y="34">+6.40 m Cumbrera</text>
+<text x="250" y="96">+3.85 m Solera</text>
+<text x="250" y="186">±0.00 m N.P.T.</text>
+<text fill="#1E5AA8" x="98" y="142">CORREDOR</text>
+</g>
+</svg>
+</div>
+<ul class="space-y-2.5 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">straighten</span>
+<span><strong class="text-on-surface">Trazado áureo:</strong> Proporciones de galería 1:1.618 para tamizar la radiación solar.</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">foundation</span>
+<span><strong class="text-on-surface">Consolidación sísmica:</strong> Confinamiento oculto compatible con mampostería histórica.</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">draw</span>
+<span><strong class="text-on-surface">Planos as-built:</strong> Entrega de expediente gráfico completo y bitácora de obra.</span>
+</li>
+</ul>
+</div>
+</div>
+
+<!-- 3-Column Experience Metrics Row (Flattened Typographic Columns) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-8 border-t border-outline-variant md:divide-x md:divide-outline-variant">
+<div class="flex items-start gap-4 md:pr-6">
+<span class="material-symbols-outlined text-[24px] text-primary shrink-0 mt-1">workspace_premium</span>
+<div>
+<span class="font-stat-counter text-headline-md text-on-surface block">22+ Años</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Práctica Profesional</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Dirección de obra nueva y rescate patrimonial en el Valle de Panchoy.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 md:px-6">
+<span class="material-symbols-outlined text-[24px] text-primary shrink-0 mt-1">verified_user</span>
+<div>
+<span class="font-stat-counter text-headline-md text-on-surface block">48 Expedientes</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Dictámenes CNPAG</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Aprobación integral de planos ejecutivos bajo normativa histórica vigente.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 md:pl-6">
+<span class="material-symbols-outlined text-[24px] text-primary shrink-0 mt-1">handyman</span>
+<div>
+<span class="font-stat-counter text-headline-md text-on-surface block">14 Maestros</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Oficios en Taller</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Canteros, carpinteros de cedro, tejeros y herreros de forja tradicional.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACTO DIRECTO & TALLER EN ANTIGUA (Flattened Open 7/5 Split) -->
+<section class="w-full bg-surface py-space-2xl" id="contacto-estudio">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
+<!-- Form Column (Left, 7 cols, Unboxed) -->
+<div class="lg:col-span-7">
+<div class="space-y-2 mb-space-lg">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Inicie su proyecto</span>
+<h2 class="font-display text-display text-on-surface">Agende una consulta preliminar</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Aceptamos un número limitado de residencias al año para mantener la supervisión directa de nuestros socios principales.
+            </p>
+</div>
+<form class="space-y-space-md" onsubmit="event.preventDefault(); alert(&#39;Gracias por su solicitud. El arquitecto Luis Gabriel Córdova revisará su proyecto en las próximas 24 horas.&#39;);">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Nombre Completo</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low border border-outline-variant text-on-surface placeholder:text-mineral-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary focus:bg-surface transition-colors font-body-md text-body-md" placeholder="Ej. Mariana de León" required type="text">
+</div>
+<div class="space-y-1">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Correo Electrónico</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low border border-outline-variant text-on-surface placeholder:text-mineral-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary focus:bg-surface transition-colors font-body-md text-body-md" placeholder="nombre@dominio.com" required type="email">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Teléfono / WhatsApp</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low border border-outline-variant text-on-surface placeholder:text-mineral-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary focus:bg-surface transition-colors font-body-md text-body-md" placeholder="+502 5555-0000" type="tel">
+</div>
+<div class="space-y-1">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Tipo de Proyecto</label>
+<select class="w-full px-4 py-3 rounded-xl bg-surface-container-low border border-outline-variant text-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary focus:bg-surface transition-colors font-body-md text-body-md">
+<option>Residencia Nueva (Desde Cero)</option>
+<option>Restauración de Casona Colonial</option>
+<option>Remodelación / Ampliación de Corredores</option>
+<option>Dictamen y Gestión de Licencia CNPAG</option>
+</select>
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Ubicación del Terreno o Finca</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low border border-outline-variant text-on-surface placeholder:text-mineral-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary focus:bg-surface transition-colors font-body-md text-body-md" placeholder="Ej. Casco Central, San Pedro, San Juan del Obispo..." type="text">
+</div>
+<div class="space-y-1">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Mensaje o Detalles de la Finca</label>
+<textarea class="w-full px-4 py-3 rounded-xl bg-surface-container-low border border-outline-variant text-on-surface placeholder:text-mineral-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary focus:bg-surface transition-colors font-body-md text-body-md" placeholder="Describa el metraje aproximado, el estado actual o la fecha proyectada de inicio..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 rounded-full bg-gradient-to-r from-[#1E5AA8] to-[#2D6CC0] hover:opacity-95 text-on-primary font-label-lg text-label-lg tracking-wider uppercase font-bold shadow-lg transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Enviar solicitud de consulta preliminar</span>
+</button>
+</form>
+</div>
+
+<!-- Studio Location & Details Column (Right, 5 cols, Unboxed) -->
+<div class="lg:col-span-5 flex flex-col justify-between space-y-6 lg:border-l lg:border-outline-variant lg:pl-12">
+<div class="space-y-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Sede Antigua</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">El Taller de San José El Viejo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                Un espacio de trabajo habilitado en un claustro del siglo XVII donde resguardamos nuestra canteroteca, muestras de cal y archivos de dibujo.
+              </p>
+</div>
+<div class="w-full h-52 bg-cover bg-center rounded-2xl relative overflow-hidden" data-location="La Antigua Guatemala, Sacatepequez" style="background-image: url(&#34;https://lh3.googleusercontent.com/aida-public/AB6AXuDuRT0xg0c3RgUpeFIaUUUOzIhg6K3XC_kQMxcEVv9qRFDXjp5x1UMNoMdnL1FI9I4vamkJnkDqb6A4UOS6dztZiqqFpGr4ksVTUTkHmqeDHZnWryGyCAgJOS_WDENJ9c61MRh-3-1SayKxEDpPRTtgynR0rT5KQIFeYTMNFXn28GAY-eNzLoMn0XYtXjewAW5fsiu4Rx53JiH4OXoLhLvfEkZJWc2W6bWP7-u2y7PL&#34;);">
+<div class="absolute bottom-3 left-3 px-3.5 py-1.5 rounded-full bg-surface shadow-sm font-label-sm text-label-sm text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[16px]">location_on</span>
+<span>4ª Calle Oriente #14, Antigua</span>
+</div>
+</div>
+<div class="space-y-3 pt-2 text-on-surface font-body-md text-body-md">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">schedule</span>
+<div>
+<span class="font-semibold block">Horario de Taller</span>
+<span class="text-on-surface-variant text-body-sm font-body-sm">Lunes a Viernes: 08:30 – 17:30 hrs<br>Sábados: Con cita previa</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">call</span>
+<div>
+<span class="font-semibold block">Teléfono Directo</span>
+<span class="text-on-surface-variant text-body-sm font-body-sm">+502 7832-4400 / +502 7832-9410</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">mail</span>
+<div>
+<span class="font-semibold block">Correspondencia</span>
+<span class="text-on-surface-variant text-body-sm font-body-sm">taller@canteraycal.com</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-5 border-t border-outline-variant flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+              Acreditación Patrimonial CNPAG ARQ-1148
+            </span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Valle de Panchoy</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</main>
+
+<footer class="w-full bg-surface text-on-surface-variant border-t border-outline-variant">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 py-space-2xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl">
+<div class="md:col-span-2 space-y-space-sm">
+<h3 class="font-headline-md text-headline-md text-primary">Cantera &amp; Cal</h3>
+<p class="font-quote-editorial text-quote-editorial text-primary-container italic">Restauración, memoria constructiva y arquitectura colonial contemporánea.</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md pt-space-xs">Práctica colegiada acreditada para intervención patrimonial, consolidación estructural de calicanto y diseño residencial de bajo impacto histórico en el Valle de Panchoy.</p>
+</div>
+<div class="space-y-space-sm">
+<h4 class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Estudio &amp; Taller</h4>
+<p class="font-body-sm text-body-sm">5ª Avenida Norte No. 24<br>La Antigua Guatemala, Sacatepéquez<br>03001, Guatemala</p>
+<p class="font-body-sm text-body-sm pt-space-xs">+502 7832 9410<br>antigua@canteraycal.gt</p>
+</div>
+<div class="space-y-space-sm">
+<h4 class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Acreditación Patrimonial</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Registro Profesional CNPAG No. ARQ-1148<br>Consejo Nacional para la Protección de La Antigua Guatemala.</p>
+<div class="pt-space-xs inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-fixed-dim border border-primary-fixed text-primary font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>Licencia Patrimonial Vigente
+</div>
+</div>
+</div>
+<div class="pt-space-lg border-t border-outline-variant flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm">
+<p>© 2025 Cantera &amp; Cal S.A. Todos los derechos reservados.</p>
+<div class="flex items-center gap-space-lg font-label-md text-label-md">
+<a class="hover:text-primary transition-colors" data-path="aviso-legal" href="#">Aviso Legal</a>
+<a class="hover:text-primary transition-colors" data-path="normativa-cnpag" href="#">Normativa CNPAG</a>
+<a class="hover:text-primary transition-colors" data-path="privacidad" href="#">Privacidad</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
